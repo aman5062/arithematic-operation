@@ -1,0 +1,19 @@
+{
+  "name": "arithematic-operation",
+  "version": "1.0.0",
+  "description": "This a module for working on all the arithematic operations easily",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aman5062/arithematic-operation.git"
+  },
+  "author": "Aman keshri",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/aman5062/arithematic-operation/issues"
+  },
+  "homepage": "https://github.com/aman5062/arithematic-operation#readme"
+}
